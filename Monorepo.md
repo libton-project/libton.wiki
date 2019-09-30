@@ -4,7 +4,7 @@
 
 ```bash
 # at the root directory of the repo
-yarn add husky -W
+yarn add husky -W --dev
 ```
 
 2- add the husky config file `.huskyrc.yml`
